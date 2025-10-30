@@ -1,0 +1,2 @@
+200
+{' ': 1, 'sold': 15, 'string': 585, 'unavailable': 1, "'available' if 'available' == 'sold' else 'sold'": 1, "'available' if 'sold' == 'sold' else 'sold'": 1, 'yes': 1, 'pending': 5, 'available': 172, 'Not Available': 1, "'available' if 'pending' == 'sold' else 'sold'": 1, 'Available': 1}
